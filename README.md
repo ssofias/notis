@@ -20,6 +20,7 @@ En todo-app der det skal gå raskt å skrive inn oppgaver, og der jobb og fritid
 - [Oversikt](docs/oversikt.md): problemet, omfanget og suksesskriteriene
 - [Arkitektur](docs/arkitektur.md): data, tilgang, feilhåndtering og kanttilfeller
 - [Beslutninger](docs/beslutninger.md): hva som ble valgt, og hva det koster
+- [Kostnader](docs/kostnader.md): gratisnivåer og sperrer mot overforbruk
 - [Konvensjoner](docs/konvensjoner.md)
 
 ## Kjøre lokalt
