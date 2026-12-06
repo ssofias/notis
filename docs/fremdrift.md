@@ -14,9 +14,9 @@
 - [x] Første test: `/health`
 - [x] CI-arbeidsflyt
 - [x] AGENTS.md, README, konvensjoner, fremdrift
-- [ ] Offentlig repo på GitHub og første push
-- [ ] CI grønn på GitHub
-- [ ] Beskyttet `main` (pull request og grønn CI kreves)
+- [x ] Offentlig repo på GitHub og første push
+- [x ] CI grønn på GitHub
+- [x ] Beskyttet `main` (pull request og grønn CI kreves)
 - [ ] Sjekk kostnaden for Log Analytics og vilkårene for gratisnivåene i Azure på nytt
 
 ## Fase 3 – oppdeling
