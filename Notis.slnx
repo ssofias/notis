@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Notis.Client/Notis.Client.csproj" />
+    <Project Path="src/Notis.Server/Notis.Server.csproj" />
+    <Project Path="src/Notis.Shared/Notis.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Notis.Tests/Notis.Tests.csproj" />
+  </Folder>
+</Solution>
