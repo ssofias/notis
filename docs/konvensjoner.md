@@ -30,9 +30,36 @@
 - Hvert suksesskriterium i `docs/oversikt.md` skal ha minst én test.
 
 ## Git
-- Grener: `feat/kort-beskrivelse`, `fix/...`, `docs/...`, `chore/...`.
-- Commit-meldinger i imperativ på engelsk: `Add health endpoint`.
+- Grener: `<type>/kort-beskrivelse`, med de samme typene som i commit-meldingene, for eksempel `feat/quick-add` eller `docs/conventional-commits`.
 - Én endring per pull request. CI må være grønn før sammenslåing.
+- Vi bruker bare squash, så **tittelen på pull requesten blir commit-meldingen på `main`**. Tittelen må derfor følge reglene under.
+
+### Commit-meldinger: Conventional Commits
+Vi følger [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/).
+
+```
+<type>(valgfritt område): <beskrivelse>
+
+docs: mark phase 2 setup steps as done
+feat(api): add endpoint for creating tasks
+fix(calendar): keep date-only deadlines on the right day
+```
+
+- Beskrivelsen er på engelsk, i imperativ, med liten forbokstav og uten punktum. Den skal passe i «If applied, this commit will ___». Hold den under ca. 50 tegn.
+- Områder vi bruker: `client`, `server`, `api`, `auth`, `ai`, `calendar`, `db`. Området kan utelates.
+- En endring som bryter noe som fantes, markeres med `!` etter typen (`feat(api)!: ...`) og forklares med `BREAKING CHANGE:` nederst i meldingen.
+
+| Type | Brukes når |
+|---|---|
+| `feat` | ny funksjon for brukeren |
+| `fix` | feilretting |
+| `docs` | bare dokumentasjon |
+| `test` | nye eller endrede tester, uten endret oppførsel |
+| `refactor` | koden endres uten at oppførselen endres |
+| `ci` | GitHub Actions og bygg i skyen |
+| `chore` | vedlikehold, for eksempel pakkeoppdateringer |
+
+Første commit i repoet (`Set up solution skeleton, CI and project docs`) ble skrevet før denne regelen og følger den ikke.
 
 ## Logging
 - `ILogger` med strukturerte felt. Logg ID-er, statuskoder og varighet.
