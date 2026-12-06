@@ -19,8 +19,21 @@
 - [x] Beskyttet `main` (pull request og grønn CI kreves)
 - [x] Sjekk kostnaden for Log Analytics og vilkårene for gratisnivåene i Azure på nytt (`kostnader.md`)
 
-## Fase 3 – oppdeling
-- [ ] Del versjon 1 opp i små oppgaver med spesifikasjoner i `docs/spesifikasjoner/`
+## Fase 3 – oppdeling (pågår)
+Versjon 1 bygges skive for skive. Hver skive går gjennom alle lagene og har en spesifikasjon i `spesifikasjoner/`.
+
+- [ ] 1. Rask inntasting: tittel og Enter, i minnet, bare lokalt ([spesifikasjon](spesifikasjoner/01-rask-inntasting.md))
+- [ ] 2. Lagring i Cosmos DB
+- [ ] 3. Innlogging med Google og tillatelseslisten
+- [ ] 4. Utrulling til Azure
+- [ ] 5. Rom: Jobb og Fritid, med farge og sist brukte rom
+- [ ] 6. Lister i rommene
+- [ ] 7. Detaljer: beskrivelse, frist, varighet og underoppgaver
+- [ ] 8. Fullføre, slette og angre
+- [ ] 9. Kalender
+- [ ] 10. Demobrukere
+- [ ] 11. KI-inntasting og testsett
+- [ ] 12. Mobil og PWA
 
 ## Senere idéer
 - Norske helligdager og røde dager i kalenderen
