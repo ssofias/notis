@@ -15,7 +15,8 @@ public class InMemoryTaskRepository : ITaskRepository
 
     public Task<TaskDto?> GetByIdAsync(Guid id)
     {
-        throw new NotImplementedException();
+        TaskDto? task = _tasks.GetValueOrDefault(id);
+        return Task.FromResult(task);
     }
 
     public Task<IReadOnlyList<TaskDto>> ListAsync()

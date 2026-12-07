@@ -19,4 +19,45 @@ public class InMemoryTaskRepositoryTests
         Assert.Single(all);
         Assert.Equal(task, all[0]);
     }
+
+    [Fact]
+    public async Task TryAddAsync_with_existing_id_returns_false_and_keeps_first()
+    {
+        var repository = new InMemoryTaskRepository();
+        var id = Guid.CreateVersion7();
+        var createdAt = new DateTimeOffset(2026, 12, 7, 12, 0, 0, TimeSpan.Zero);
+        var first = new TaskDto(id, "Les artikkel", createdAt);
+        var second = new TaskDto(id, "Noe annet", createdAt);
+
+        await repository.TryAddAsync(first);
+        bool addedAgain = await repository.TryAddAsync(second);
+        var all = await repository.ListAsync();
+
+        Assert.False(addedAgain);
+        Assert.Single(all);
+        Assert.Equal(first, all[0]);
+    }
+
+    [Fact]
+    public async Task GetByIdAsync_with_existing_id_returns_task()
+    {
+        var repository = new InMemoryTaskRepository();
+        var createdAt = new DateTimeOffset(2026, 12, 7, 12, 0, 0, TimeSpan.Zero);
+        var task = new TaskDto(Guid.CreateVersion7(), "Les artikkel", createdAt);
+        await repository.TryAddAsync(task);
+
+        var found = await repository.GetByIdAsync(task.Id);
+
+        Assert.Equal(task, found);
+    }
+
+    [Fact]
+    public async Task GetByIdAsync_with_unknown_id_returns_null()
+    {
+        var repository = new InMemoryTaskRepository();
+
+        var found = await repository.GetByIdAsync(Guid.CreateVersion7());
+
+        Assert.Null(found);
+    }
 }
