@@ -39,10 +39,10 @@ Korte notater om valg der noe ble valgt bort. Format: situasjon, beslutning, alt
 - **Hva det koster:** Noen kroner i måneden, og avhengighet av en ekstern tjeneste. Oppgavetekstene mine sendes til leverandøren. Demoen må ha grenser for antall KI-kall, ellers kan kostnaden løpe løpsk.
 
 ## 7. Kostnadsramme
-- **Situasjon:** Appen skulle egentlig være helt gratis, men KI-kall koster penger per kall. Claude Max-abonnementet dekker ikke API-kall fra egne apper.
-- **Beslutning:** 0 kr for hosting og database. Under 20 kr per måned for KI, med et hardt utgiftstak i Anthropic Console.
-- **Alternativer:** Gratisnivåer med strenge grenser (for eksempel prøvekreditt), eller ingen KI.
-- **Hva det koster:** Et eget API-kort med forhåndsbetalt kreditt, og at noen må passe på forbruket.
+- **Situasjon:** Appen skulle egentlig være helt gratis, men KI-kall koster penger per kall. API-kall fra egne apper faktureres separat fra Claude-abonnementet, men Max-abonnementet gir 100 dollar i API-kreditt hver måned.
+- **Beslutning:** 0 kr for hosting og database. KI-kallene betales med API-kreditten fra Max. Rammen er fortsatt under 20 kr per måned, med et hardt utgiftstak i Anthropic Console, slik at appen fortsatt har råd til å kjøre hvis kreditten forsvinner.
+- **Alternativer:** Et eget API-kort med forhåndsbetalt kreditt fra starten (var den første planen, er nå reserven), gratisnivåer med strenge grenser, eller ingen KI.
+- **Hva det koster:** Notis blir avhengig av at jeg har Max. Uten Max må et eget API-kort tas i bruk. Noen må fortsatt passe på forbruket, og taket på antall kall i demoen beholdes som vern mot misbruk.
 
 ## 8. Stakk: Blazor WebAssembly og ASP.NET Core i én app
 - **Situasjon:** C# skal være hovedspråket, jeg er nybegynner, og annonsen ber om C#/.NET.
