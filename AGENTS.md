@@ -2,6 +2,14 @@
 
 Notis er et todo-program med to rom (Jobb og Fritid), laget med Blazor WebAssembly og ASP.NET Core. Les `docs/oversikt.md`, `docs/arkitektur.md` og `docs/beslutninger.md` før du foreslår endringer.
 
+## Metode
+Prosjektet følger pensumet «Ingeniørvurderinger». PDF-en ligger lokalt hos eieren i `%USERPROFILE%\Downloads\Ingeniorvurderinger.pdf` og skal ikke legges i repoet. Les den ved starten av en økt hvis den finnes.
+- Del 1 (varige prinsipper) og tabellen over kanttilfeller i 1.5 gjelder all kode og alle tester.
+- Gå gjennom kode med de fem stegene i 2.2. «Ferdig» betyr tester som passerer i CI (2.1).
+- Hver enhet følger løkken i del 4, steg 4: spesifikasjon, gren, tester, plan, implementasjon, gjennomgang, pull request, fremdrift.
+- Henvis til avsnittet (for eksempel «1.5») når du bruker et prinsipp, så eieren lærer å kjenne det igjen.
+- Finnes ikke PDF-en, gjelder reglene i denne filen alene. Ikke gjett hva den sier.
+
 ## Hvordan vi jobber
 - Diskuter og bli enig med eieren før du skriver kode for en ny del. Vis forslaget først.
 - Eieren lærer C#. Datamodellen og de første testene skriver eieren selv. Gi oppgave og hint, ikke ferdig kode, med mindre eieren ber om det.
