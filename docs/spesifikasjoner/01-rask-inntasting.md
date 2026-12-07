@@ -33,7 +33,9 @@ DTO-er:
 ### Validering av tittel
 - Mellomrom foran og bak fjernes (også linjeskift og tabulator).
 - Tittelen er tom hvis den bare består av mellomrom eller usynlige tegn (for eksempel null-bredde-mellomrom `U+200B`). Da avvises den.
+  - Et tegn regnes som usynlig når `char.IsWhiteSpace` er sann, eller når Unicode-kategorien er `Format` (der `U+200B` og `U+200D` hører hjemme). Tittelen er gyldig hvis minst ett tegn ikke er usynlig. Vi sjekker bare og fjerner ingen tegn, så emoji som er satt sammen med usynlige tegn (for eksempel 👨‍👩‍👧), beholdes uendret.
 - Over 200 tegn etter trimming avvises. Den kuttes ikke i stillhet.
+  - Lengden måles med `string.Length`, altså i UTF-16-enheter. Det er det samme JSON og databasen måler. En emoji som 😊 teller derfor 2. Vi har valgt bort å telle synlige tegn, fordi det er mer komplisert og 200 er romslig nok.
 - Æ, ø, å og emoji beholdes uendret.
 - Valideringen ligger i `Notis.Shared`, så klienten og serveren bruker nøyaktig samme regel. **Serveren validerer alltid**, uansett hva klienten har sjekket.
 
