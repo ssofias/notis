@@ -21,7 +21,9 @@ public class InMemoryTaskRepository : ITaskRepository
 
     public Task<IReadOnlyList<TaskDto>> ListAsync()
     {
-        IReadOnlyList<TaskDto> list = _tasks.Values.ToList();
+        IReadOnlyList<TaskDto> list = _tasks.Values
+            .OrderByDescending(task => task.CreatedAt)
+            .ToList();
         return Task.FromResult(list);
     }
 }

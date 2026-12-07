@@ -60,4 +60,25 @@ public class InMemoryTaskRepositoryTests
 
         Assert.Null(found);
     }
+
+    [Fact]
+    public async Task ListAsync_returns_newest_first()
+    {
+        var repository = new InMemoryTaskRepository();
+        var middle = new TaskDto(Guid.CreateVersion7(), "Midten",
+            new DateTimeOffset(2026, 12, 7, 11, 0, 0, TimeSpan.Zero));
+        var oldest = new TaskDto(Guid.CreateVersion7(), "Eldst",
+            new DateTimeOffset(2026, 12, 7, 10, 0, 0, TimeSpan.Zero));
+        var newest = new TaskDto(Guid.CreateVersion7(), "Nyest",
+            new DateTimeOffset(2026, 12, 7, 12, 0, 0, TimeSpan.Zero));
+
+        await repository.TryAddAsync(middle);
+        await repository.TryAddAsync(oldest);
+        await repository.TryAddAsync(newest);
+        var all = await repository.ListAsync();
+
+        Assert.Equal(newest, all[0]);
+        Assert.Equal(middle, all[1]);
+        Assert.Equal(oldest, all[2]);
+    }
 }
