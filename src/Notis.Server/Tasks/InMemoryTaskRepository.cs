@@ -1,0 +1,26 @@
+using System.Collections.Concurrent;
+using Notis.Shared.Tasks;
+
+namespace Notis.Server.Tasks;
+
+public class InMemoryTaskRepository : ITaskRepository
+{
+    private readonly ConcurrentDictionary<Guid, TaskDto> _tasks = new();
+
+    public Task<bool> TryAddAsync(TaskDto task)
+    {
+        bool added = _tasks.TryAdd(task.Id, task);
+        return Task.FromResult(added);
+    }
+
+    public Task<TaskDto?> GetByIdAsync(Guid id)
+    {
+        throw new NotImplementedException();
+    }
+
+    public Task<IReadOnlyList<TaskDto>> ListAsync()
+    {
+        IReadOnlyList<TaskDto> list = _tasks.Values.ToList();
+        return Task.FromResult(list);
+    }
+}
