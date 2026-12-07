@@ -38,7 +38,7 @@ Det tar for lang tid å skrive inn oppgaver i dagens todo-apper, så oppgaver bl
 
 ## Rammebetingelser
 - Hosting og database skal koste 0 kr. Gratisnivåer endres ofte, så vilkårene må sjekkes når vi velger.
-- KI-kall skal koste under 20 kr per måned, med et hardt utgiftstak. Claude-API-et faktureres separat fra Claude-abonnementet.
+- KI-kall skal koste under 20 kr per måned, med et hardt utgiftstak. Claude-API-et faktureres separat fra Claude-abonnementet, men betales foreløpig med API-kreditten som følger med Max (beslutning 7).
 
 ## Suksesskriterier (skal kunne bli tester)
 - En oppgave med bare tittel lagres med Enter, uten at jeg trenger å bruke musen.

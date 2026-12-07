@@ -16,7 +16,7 @@ Et budsjett i Azure Cost Management **varsler**, men stopper ingenting. Et ekte 
 | GitHub Actions | Gratis for offentlige repoer | Noen minutter per PR | – |
 
 ## Det som koster penger
-- **Claude-API-et:** under 20 kr per måned. Ekte utgiftstak i Anthropic Console (beslutning 7).
+- **Claude-API-et:** betales med API-kreditten fra Max. Rammen er under 20 kr per måned, og utgiftstaket i Anthropic Console beholdes (beslutning 7).
 
 ## Tiltak når vi oppretter Azure-ressursene
 1. Container Apps: maks 1 replika, minimum 0, 0,25 vCPU og 0,5 GiB.
