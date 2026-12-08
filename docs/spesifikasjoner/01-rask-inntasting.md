@@ -89,7 +89,8 @@ Body: `CreateTaskRequest`
 | Grensesnittet | Jeg, og vi ser på det sammen |
 
 ## Rekkefølge (én pull request per punkt)
-1. `feat(shared): add task model and title validation`, med tester 1–4
-2. `feat(server): add in-memory task repository`
-3. `feat(api): add endpoints for creating and listing tasks`, med tester 5–10
-4. `feat(client): add quick-add input and task list`, med manuell sjekk 11–12
+1. `feat(shared): add task records` (#7)
+2. `feat(shared): add title validation`, med tester 1–4 (#8)
+3. `feat(server): add in-memory task repository` (#9)
+4. `feat(api): add endpoints for creating and listing tasks`, med tester 5–10
+5. `feat(client): add quick-add input and task list`, med manuell sjekk 11–12

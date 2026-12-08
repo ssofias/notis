@@ -33,6 +33,7 @@
 - Grener: `<type>/kort-beskrivelse`, med de samme typene som i commit-meldingene, for eksempel `feat/quick-add` eller `docs/conventional-commits`.
 - Én endring per pull request. CI må være grønn før sammenslåing.
 - Vi bruker bare squash, så **tittelen på pull requesten blir commit-meldingen på `main`**. Tittelen må derfor følge reglene under.
+- GitHub foreslår grennavnet som tittel (for eksempel `feat/task repository`). Rett tittelen når du lager pull requesten, og sjekk den en gang til før «Squash and merge».
 
 ### Commit-meldinger: Conventional Commits
 Vi følger [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/).
@@ -46,7 +47,7 @@ fix(calendar): keep date-only deadlines on the right day
 ```
 
 - Beskrivelsen er på engelsk, i imperativ, med liten forbokstav og uten punktum. Den skal passe i «If applied, this commit will ___». Hold den under ca. 50 tegn.
-- Områder vi bruker: `client`, `server`, `api`, `auth`, `ai`, `calendar`, `db`. Området kan utelates.
+- Områder vi bruker: `client`, `server`, `shared`, `api`, `auth`, `ai`, `calendar`, `db`. Området kan utelates.
 - En endring som bryter noe som fantes, markeres med `!` etter typen (`feat(api)!: ...`) og forklares med `BREAKING CHANGE:` nederst i meldingen.
 
 | Type | Brukes når |
@@ -59,7 +60,7 @@ fix(calendar): keep date-only deadlines on the right day
 | `ci` | GitHub Actions og bygg i skyen |
 | `chore` | vedlikehold, for eksempel pakkeoppdateringer |
 
-Første commit i repoet (`Set up solution skeleton, CI and project docs`) ble skrevet før denne regelen og følger den ikke.
+Første commit i repoet (`Set up solution skeleton, CI and project docs`) ble skrevet før denne regelen og følger den ikke. PR #9 (`feat/task repository`) fikk grennavnet som tittel ved en feil.
 
 ## Logging
 - `ILogger` med strukturerte felt. Logg ID-er, statuskoder og varighet.
