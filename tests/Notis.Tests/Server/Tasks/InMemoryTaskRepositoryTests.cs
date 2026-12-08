@@ -81,4 +81,21 @@ public class InMemoryTaskRepositoryTests
         Assert.Equal(middle, all[1]);
         Assert.Equal(oldest, all[2]);
     }
+
+    [Fact]
+    public async Task TryAddAsync_with_same_id_in_parallel_adds_only_one()
+    {
+        var repository = new InMemoryTaskRepository();
+        var id = Guid.CreateVersion7();
+        var createdAt = new DateTimeOffset(2026, 12, 7, 12, 0, 0, TimeSpan.Zero);
+
+        var attempts = Enumerable.Range(0, 100)
+            .Select(i => Task.Run(() =>
+                repository.TryAddAsync(new TaskDto(id, $"Forsøk {i}", createdAt))));
+        bool[] results = await Task.WhenAll(attempts);
+        var all = await repository.ListAsync();
+
+        Assert.Single(results, added => added);
+        Assert.Single(all);
+    }
 }
