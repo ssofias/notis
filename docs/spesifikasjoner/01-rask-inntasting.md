@@ -92,5 +92,5 @@ Body: `CreateTaskRequest`
 1. `feat(shared): add task records` (#7)
 2. `feat(shared): add title validation`, med tester 1–4 (#8)
 3. `feat(server): add in-memory task repository` (#9)
-4. `feat(api): add endpoints for creating and listing tasks`, med tester 5–10
+4. `feat(api): add endpoints for creating and listing tasks`, med tester 5–10 (#11)
 5. `feat(client): add quick-add input and task list`, med manuell sjekk 11–12
